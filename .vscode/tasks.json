@@ -1,0 +1,27 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "build",
+			"type": "shell",
+			"command": "g++",
+			"args": [
+				"src/main.cpp",
+				"-o",
+				"build/app.exe",
+				"-lopengl32",
+				"-lgdi32",
+				"-luser32",
+				"-std=c++17",
+				"-Wall",
+				"-mwindows",
+				"-DUNICODE",
+				"-D_UNICODE"
+			],
+			"group": {
+				"kind": "build",
+				"isDefault": true
+			}
+		}
+	]
+}
